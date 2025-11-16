@@ -1,0 +1,5 @@
+{
+  "name": "go-file-manager",
+  "transport": "stdio",
+  "command": ["./go-file-manager"]
+}
